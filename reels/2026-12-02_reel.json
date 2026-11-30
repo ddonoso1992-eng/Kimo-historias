@@ -1,19 +1,19 @@
 {
-  "imagen": "fotos_ia/2026-12-02_set-football-spinners-2-jugadores-kevin-de-bruyne-y-harrt-kane_persona.jpg",
+  "imagen": "fotos_ia/2026-12-02_spinner-messi_mano.jpg",
   "salida": "2026-12-02_reel",
   "clips": [
     {
-      "prompt": "Epic dreamy fantasy football commercial. Slow cinematic low-angle push-in across the wooden table while a glowing neon green pitch magically appears on the tabletop. IMPORTANT TOY MECHANICS: each little footballer figure is mounted on a horizontal axle that runs through its outstretched arms, with the axle ends resting in the two black side posts. A fingertip flicks the top of the figure's head and the figure spins rapidly forward, head over heels, 360 degrees around that horizontal axle like a foosball player, its feet striking the black and white ball which rolls into the white mini goal. The black posts never move, the figures never walk, slide, jump or stand up, they only spin in place around the axle. The left hand flicks the red number 7 figure, it whirls around its axle in a blur leaving a ring of golden sparks, and the kicked ball shoots into the goal, tiny stadium floodlights and floating confetti sparkle in the air, magical stardust bokeh, exciting mood, realistic hands, sharp focus on the spinners, the product keeps exactly the same design.",
+      "prompt": "Magical fantasy toy commercial, handheld close-up. The hand keeps holding the little footballer spinner toy exactly as in the image: the two round white caps at the ends of its outstretched arms are pinched between the thumb and the fingertips, and the arms act as a horizontal axle. The index finger gives the figure's body a quick flick and the figure spins fast, head over heels, 360 degrees around its arms between the fingers, over and over, like a fidget spinner, then slows down and stops showing the smiling face. The hand stays in the same place and keeps pinching the arm caps the whole time; the toy never leaves the fingers, never floats, never stands. While it spins, glowing light-blue and white neon sparks and tiny golden stars swirl around it in a ring, soft dreamy bokeh, the colorful play mat below glows softly, slow gentle camera push-in, realistic hand and fingers, sharp focus on the toy, the product keeps exactly the same design.",
       "duracion": 10,
-      "request_id": "01a22c56-1839-75f0-9971-9a1e051d0c64",
-      "imagen": "fotos_ia/2026-12-02_set-football-spinners-2-jugadores-kevin-de-bruyne-y-harrt-kane_persona.jpg"
+      "request_id": "01a22c98-afe0-73f9-abbe-023ac4e43a3b",
+      "imagen": "fotos_ia/2026-12-02_spinner-messi_mano.jpg"
     }
   ],
   "textos": {
-    "gancho": "Gíralo y anota",
-    "precio": "Set 2 Spinners Fútbol $12",
+    "gancho": "Gíralo con un dedo",
+    "precio": "Spinner Fútbol $4",
     "cierre": "Envíos a todo Ecuador",
     "whatsapp": "Pide por WhatsApp 098 325 1505",
-    "precio_y": 0.7
+    "precio_y": 0.8
   }
 }
