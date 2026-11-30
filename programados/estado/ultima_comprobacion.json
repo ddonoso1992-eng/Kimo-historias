@@ -1,8 +1,8 @@
 {
-  "cuando": "2026-11-25T06:15:37+00:00",
+  "cuando": "2026-11-30T06:09:33+00:00",
   "cuenta": {
     "id": "17841467127423464",
-    "media_count": 237,
+    "media_count": 242,
     "username": "kimo.ecu"
   },
   "permisos": [
@@ -37,41 +37,8 @@
       }
     ]
   },
-  "musica: DTMF Bad Bunny": [
-    {
-      "audio_id": "290874513433916",
-      "title": "Camel",
-      "display_artist": "Trout Recording"
-    },
-    {
-      "audio_id": "1949007665469799",
-      "title": "Soulstice",
-      "display_artist": "CALIDAD"
-    },
-    {
-      "audio_id": "1321653904653289",
-      "title": "Ilusiones De Mi Abuelito",
-      "display_artist": "Kolektivo"
-    },
-    {
-      "audio_id": "416978505953760",
-      "title": "Hazlo Simple (feat. JPBO)",
-      "display_artist": "Ishto Juevez"
-    }
-  ],
-  "musica: Suzuki Fuerza Regida": [
-    {
-      "audio_id": "717659726022124",
-      "title": "Dark Keys (Loop)",
-      "display_artist": "Marshall Rogalski"
-    }
-  ],
-  "musica: BbY WOW": [
-    {
-      "audio_id": "2385329925545043",
-      "title": "BbY WOW",
-      "display_artist": "KAROL G, Judeline, rusowsky"
-    },
+  "musica: Retrica Lucho RK": [],
+  "musica: Bby Wow Karol G": [
     {
       "audio_id": "1256638451637432",
       "title": "Beautiful Life",
@@ -83,9 +50,14 @@
       "display_artist": "Kolektivo"
     },
     {
-      "audio_id": "1713861923212264",
-      "title": "Lovely Day",
-      "display_artist": "Giulio Cercato"
+      "audio_id": "2243880519448914",
+      "title": "Monaco (Instrumental)",
+      "display_artist": "Tony Dark Eyes"
+    },
+    {
+      "audio_id": "634177839298356",
+      "title": "Rose Petal Love",
+      "display_artist": "Shuba"
     },
     {
       "audio_id": "761736589642441",
@@ -95,29 +67,29 @@
   ],
   "tendencia": [
     {
+      "audio_id": "1619590552945205",
+      "title": "Think I'm going dumb",
+      "display_artist": "ACE aqugounk"
+    },
+    {
       "audio_id": "1382788023218400",
       "title": "NON MI INNAMORERÓ (Brazilian Remix)",
       "display_artist": "Pucho, Gordinho Bolado, Mia, Cristy"
     },
     {
-      "audio_id": "1350757230173277",
-      "title": "GTA 6 (Grand Theft Auto Six Song)",
-      "display_artist": "AURIX232"
+      "audio_id": "2216589442049555",
+      "title": "Last Christmas (Instrumental)",
+      "display_artist": "Wham!"
     },
     {
-      "audio_id": "690549269289148",
-      "title": "Grand Theft Auto: San Andreas (Official Theme Song)",
-      "display_artist": "Michael Hunter"
+      "audio_id": "2115441332323070",
+      "title": "California",
+      "display_artist": "Los Vaguens"
     },
     {
-      "audio_id": "2330655201002925",
-      "title": "November Magic",
-      "display_artist": "Peaceful Reveries"
-    },
-    {
-      "audio_id": "348382716102226",
-      "title": "Es Válido",
-      "display_artist": "Orquesta Calibre"
+      "audio_id": "183403658964987",
+      "title": "Last Christmas (Remastered)",
+      "display_artist": "Wham!"
     }
   ]
 }
