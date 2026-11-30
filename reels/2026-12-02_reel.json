@@ -1,0 +1,25 @@
+{
+  "imagen": "fotos_ia/2026-12-02_set-football-spinners-2-jugadores-kevin-de-bruyne-y-harrt-kane_persona.jpg",
+  "salida": "2026-12-02_reel",
+  "clips": [
+    {
+      "prompt": "Epic dreamy fantasy stadium commercial. Slow cinematic low-angle push-in across the wooden table as the room lights dim and a glowing neon green football pitch magically spreads across the tabletop under the two little spinner players. Both hands spin the players, the red number 7 and the white-blue number 9 whirl and kick, the two black and white balls shoot toward the white mini goal leaving trails of golden sparks, tiny stadium floodlights and floating confetti sparkle in the air, magical stardust bokeh, energetic and exciting mood for young gamers, realistic hands, sharp focus on the spinners, the product keeps exactly the same design.",
+      "duracion": 10,
+      "request_id": "01a22b12-c603-7d98-b6ac-ef6eb0768267",
+      "imagen": "fotos_ia/2026-12-02_set-football-spinners-2-jugadores-kevin-de-bruyne-y-harrt-kane_persona.jpg"
+    },
+    {
+      "prompt": "Enchanted night-dream football fantasy reel. Smooth cinematic orbit around the table as the warm room transforms into a starry violet and electric blue neon arena. The two spinner players glow with red and blue auras, a hand flicks the red player and the ball flies in slow motion into the white goal, the net bursts into a shower of glitter and fireworks of light, floating stars and shimmering particles swirl around the mini goal, dramatic rim light, dreamlike cinematic atmosphere, natural motion, the product keeps exactly the same design.",
+      "duracion": 10,
+      "request_id": "01a22b12-c79a-7792-9054-cbba7e1f8e45",
+      "imagen": "fotos_ia/2026-12-02_set-football-spinners-2-jugadores-kevin-de-bruyne-y-harrt-kane_persona.jpg"
+    }
+  ],
+  "textos": {
+    "gancho": "El partido más épico",
+    "precio": "Set 2 Spinners Fútbol $12",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.7
+  }
+}
