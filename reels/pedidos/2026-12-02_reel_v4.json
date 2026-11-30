@@ -1,0 +1,17 @@
+{
+  "imagen": "fotos_ia/2026-12-02_spinner-messi_mano.jpg",
+  "salida": "2026-12-02_reel",
+  "clips": [
+    {
+      "prompt": "Magical fantasy toy commercial, handheld close-up. The hand keeps holding the little footballer spinner toy exactly as in the image: the two round white caps at the ends of its outstretched arms are pinched between the thumb and the fingertips, and the arms act as a horizontal axle. The index finger gives the figure's body a quick flick and the figure spins fast, head over heels, 360 degrees around its arms between the fingers, over and over, like a fidget spinner, then slows down and stops showing the smiling face. The hand stays in the same place and keeps pinching the arm caps the whole time; the toy never leaves the fingers, never floats, never stands. While it spins, glowing light-blue and white neon sparks and tiny golden stars swirl around it in a ring, soft dreamy bokeh, the colorful play mat below glows softly, slow gentle camera push-in, realistic hand and fingers, sharp focus on the toy, the product keeps exactly the same design.",
+      "duracion": 10
+    }
+  ],
+  "textos": {
+    "gancho": "Gíralo con un dedo",
+    "precio": "Spinner Fútbol $4",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.8
+  }
+}
