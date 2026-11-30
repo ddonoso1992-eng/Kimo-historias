@@ -102,7 +102,9 @@ Todos los reels salían con «BbY WOW» (audio_id 2385329925545043). **No repita
 «BbY WOW» queda vetada hasta que Diego diga lo contrario. Prioriza la lista `tendencia` que trae
 `programados/estado/ultima_comprobacion.json` (es lo que Instagram marca como tendencia y ya trae audio_id confirmado).
 
-## Spinners de fútbol: sin reels con IA (pedido de Diego, 2026-11-30)
-Los videos de IA muestran mal cómo funcionan los spinners. **No generes reels con Higgsfield de spinners de fútbol**
-("set-football-spinners-...", "set-completo-con-cancha-football-spinner-..."): salta esas fotos en la tarea de reels.
-Para spinners, Diego graba el video él mismo; solo se le agregan textos y música.
+## Spinners de fútbol: cómo se mueven (pedido de Diego, 2026-11-30)
+En los videos de IA los spinners salían movidos de pie; así NO funcionan. Cada muñeco está montado en un eje horizontal
+que pasa por sus brazos (los extremos descansan en los postes negros); se le da un toque en la cabeza y GIRA de cabeza a
+pies 360° alrededor de ese eje, como un muñeco de futbolín, y con los pies patea el balón. En todo prompt de video con
+spinners describe esa mecánica y aclara que los muñecos no caminan, no se deslizan ni se paran: solo giran en su sitio.
+Revisa los cuadros: si no giran así, no lo mandes como listo.
