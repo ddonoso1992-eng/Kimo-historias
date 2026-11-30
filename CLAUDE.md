@@ -95,3 +95,14 @@ Desde las artes del 2026-11-11, las 2 historias del día van en estilo **editori
   (usa la foto limpia, sin textos de la historia) y luego `productReorderMedia` para dejarla en posición 1 (índice, la 2.ª).
 - En la descripción del producto agrega (si no está ya) al final la MISMA nota que llevan las historias, exacta: `<p><em>Imagen referencial. Antes de comprar, solicita una foto real del producto: el tamaño y las proporciones pueden variar según el ángulo de la fotografía.</em></p>`
 - Cuando el producto sea pulsera/joya italiana, genera la imagen con la foto real de la pulsera y del charm como referencia: eslabones cuadrados (~9x9 mm), pegados, y el charm como un eslabón más.
+
+## Música sin repetir (pedido de Diego, 2026-11-30)
+Todos los reels salían con «BbY WOW» (audio_id 2385329925545043). **No repitas canción:** antes de proponer una, junta los
+`audio_id` de `programados/publicados/*reel*.json` y de `programados/*reel*.json`; no uses ninguno de los últimos 5 reels.
+«BbY WOW» queda vetada hasta que Diego diga lo contrario. Prioriza la lista `tendencia` que trae
+`programados/estado/ultima_comprobacion.json` (es lo que Instagram marca como tendencia y ya trae audio_id confirmado).
+
+## Spinners de fútbol: sin reels con IA (pedido de Diego, 2026-11-30)
+Los videos de IA muestran mal cómo funcionan los spinners. **No generes reels con Higgsfield de spinners de fútbol**
+("set-football-spinners-...", "set-completo-con-cancha-football-spinner-..."): salta esas fotos en la tarea de reels.
+Para spinners, Diego graba el video él mismo; solo se le agregan textos y música.
