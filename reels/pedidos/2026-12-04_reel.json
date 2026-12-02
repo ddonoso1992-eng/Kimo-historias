@@ -1,0 +1,23 @@
+{
+  "imagen": "fotos_ia/2026-12-04_abalorio-torre-eiffel_persona.jpg",
+  "salida": "2026-12-04_reel",
+  "clips": [
+    {
+      "prompt": "Realistic aspirational lifestyle commercial, Friday afternoon in a chic Quito cafe with friends. Smooth handheld push-in toward her wrist as she lowers the ceramic cup, laughs with her friends off-camera and proudly twists her wrist so the tiny silver Eiffel Tower charm swings on the snake-chain bracelet and catches warm window sunlight with a crisp sparkle. Cream knit sweater, soft pink flowers and warm bokeh behind, natural skin texture, shallow depth of field, confident stylish young woman vibe, true-to-life small charm scale, sharp focus on the silver bracelet and Eiffel Tower charm, the product keeps exactly the same design.",
+      "duracion": 10,
+      "imagen": "fotos_ia/2026-12-04_abalorio-torre-eiffel_persona.jpg"
+    },
+    {
+      "prompt": "Realistic girls night out social media ad. Cinematic slow orbit around her hand as she raises her wrist to toast with her friends' glasses at a festive rooftop terrace at dusk, city lights of Quito and Christmas string lights glowing in the background. The silver snake-chain bracelet with the small Eiffel Tower charm dangles and glints as she smiles and shows it off proudly to her friends, natural motion, true-to-life scale, premium jewelry commercial lighting, the product keeps exactly the same design.",
+      "duracion": 10,
+      "imagen": "fotos_ia/2026-12-04_abalorio-torre-eiffel_persona.jpg"
+    }
+  ],
+  "textos": {
+    "gancho": "Tu pedacito de París",
+    "precio": "Charm Plata 925 Torre Eiffel $10",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.78
+  }
+}
