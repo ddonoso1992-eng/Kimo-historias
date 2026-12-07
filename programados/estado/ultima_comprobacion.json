@@ -1,8 +1,8 @@
 {
-  "cuando": "2026-12-02T06:11:47+00:00",
+  "cuando": "2026-12-07T06:10:11+00:00",
   "cuenta": {
     "id": "17841467127423464",
-    "media_count": 242,
+    "media_count": 244,
     "username": "kimo.ecu"
   },
   "permisos": [
@@ -37,58 +37,33 @@
       }
     ]
   },
-  "musica: DtMF Bad Bunny": [
-    {
-      "audio_id": "2243880519448914",
-      "title": "Monaco (Instrumental)",
-      "display_artist": "Tony Dark Eyes"
-    },
-    {
-      "audio_id": "1949007665469799",
-      "title": "Soulstice",
-      "display_artist": "CALIDAD"
-    },
-    {
-      "audio_id": "1858297981729030",
-      "title": "Make A Move (Instrumental)",
-      "display_artist": "Global Genius"
-    },
-    {
-      "audio_id": "1418264209383183",
-      "title": "Hasta Donde Nos De",
-      "display_artist": "Villa"
-    },
-    {
-      "audio_id": "1321653904653289",
-      "title": "Ilusiones De Mi Abuelito",
-      "display_artist": "Kolektivo"
-    }
-  ],
+  "musica: Deck The Halls Jazz Global Genius": [],
+  "musica: DROP IT LIKE ITS HOT x STAYIN ALIVE ALTEGO": [],
   "tendencia": [
     {
-      "audio_id": "2216589442049555",
-      "title": "Last Christmas (Instrumental)",
-      "display_artist": "Wham!"
+      "audio_id": "1840537927133614",
+      "title": "Cochita Consentida",
+      "display_artist": "Nico Salas"
     },
     {
-      "audio_id": "1619590552945205",
-      "title": "Think I'm going dumb",
-      "display_artist": "ACE aqugounk"
+      "audio_id": "242101703312540",
+      "title": "El Chulla Quiteno",
+      "display_artist": "Grupo Tradicion"
     },
     {
-      "audio_id": "2115441332323070",
-      "title": "California",
-      "display_artist": "Los Vaguens"
+      "audio_id": "2370628820359785",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "display_artist": "CODE KUNST, Jung Kook"
     },
     {
-      "audio_id": "183403658964987",
-      "title": "Last Christmas (Remastered)",
-      "display_artist": "Wham!"
+      "audio_id": "1845385749933597",
+      "title": "El Jingle Bells",
+      "display_artist": "HAZHLOW"
     },
     {
-      "audio_id": "521711751036658",
-      "title": "Twinkling Lights (Reimagined)",
-      "display_artist": "Auni"
+      "audio_id": "1146000641124414",
+      "title": "Soba Que Soba (feat. Dicky Ranking)",
+      "display_artist": "Sir Andy Vaney"
     }
   ]
 }
