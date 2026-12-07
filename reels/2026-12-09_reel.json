@@ -1,0 +1,25 @@
+{
+  "imagen": "fotos_ia/2026-12-09_lego-carro-azul_persona.jpg",
+  "salida": "2026-12-09_reel",
+  "clips": [
+    {
+      "prompt": "Magical fantasy toy commercial, dreamy cinematic slow push-in toward the blue brick-built sports car on the wooden desk as the room dims and glowing electric-blue neon light outlines the car body. The hands gently click the rear spoiler into place and the moment it locks, golden sparkles and tiny glowing stars burst from the car, the headlights light up bright white and the wheels begin to softly spin, as if the car comes to life. Loose blue bricks float gently around it in a dreamlike glow, shallow depth of field, shimmering bokeh, premium toy ad lighting, true-to-life scale, the product keeps exactly the same design.",
+      "duracion": 10,
+      "imagen": "fotos_ia/2026-12-09_lego-carro-azul_persona.jpg",
+      "request_id": "01a24f36-010e-7221-b12e-caa123a6a2c9"
+    },
+    {
+      "prompt": "Dreamlike neon night fantasy, cinematic low-angle slow orbit around the finished blue brick-built sports car on the desk, which now glows under a purple and blue neon aurora with light trails streaking past like a racing tunnel and magical glitter drifting through the air. The hands slowly lift away revealing the complete car, its headlights shining and chrome-colored arches reflecting the neon, tiny sparks dancing on the wooden surface like a racetrack. Epic cinematic atmosphere, sharp focus on the car, true-to-life scale, the product keeps exactly the same design.",
+      "duracion": 10,
+      "imagen": "fotos_ia/2026-12-09_lego-carro-azul_persona.jpg",
+      "request_id": "01a24f36-01f3-7854-a440-1ef4cef06808"
+    }
+  ],
+  "textos": {
+    "gancho": "Ármalo y hazlo brillar",
+    "precio": "Carro de Bloques Azul 5",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.72
+  }
+}
