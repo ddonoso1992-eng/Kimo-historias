@@ -1,5 +1,5 @@
 {
-  "cuando": "2026-12-07T06:10:11+00:00",
+  "cuando": "2026-12-07T06:10:47+00:00",
   "cuenta": {
     "id": "17841467127423464",
     "media_count": 244,
@@ -37,8 +37,45 @@
       }
     ]
   },
-  "musica: Deck The Halls Jazz Global Genius": [],
-  "musica: DROP IT LIKE ITS HOT x STAYIN ALIVE ALTEGO": [],
+  "musica: Deck The Halls Jazz": [
+    {
+      "audio_id": "1072394718684313",
+      "title": "Drive",
+      "display_artist": "Jordan Olmos"
+    },
+    {
+      "audio_id": "421628928515941",
+      "title": "Joy To The World",
+      "display_artist": "Global Genius"
+    },
+    {
+      "audio_id": "407260304871635",
+      "title": "Deck The Halls",
+      "display_artist": "Peter Collins"
+    },
+    {
+      "audio_id": "806407797436796",
+      "title": "All The Smoke",
+      "display_artist": "Jumbo"
+    },
+    {
+      "audio_id": "37788696224111486",
+      "title": "Lofi Jingle Bells",
+      "display_artist": "Afterlight"
+    }
+  ],
+  "musica: Stayin Alive Drop It Like Its Hot": [
+    {
+      "audio_id": "1809142720268863",
+      "title": "In A Fog",
+      "display_artist": "Vestevent"
+    },
+    {
+      "audio_id": "799277344018869",
+      "title": "Build It Up",
+      "display_artist": "Ethan Schreiber"
+    }
+  ],
   "tendencia": [
     {
       "audio_id": "1840537927133614",
