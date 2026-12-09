@@ -1,8 +1,8 @@
 {
-  "cuando": "2026-12-07T06:10:47+00:00",
+  "cuando": "2026-12-09T06:09:58+00:00",
   "cuenta": {
     "id": "17841467127423464",
-    "media_count": 244,
+    "media_count": 245,
     "username": "kimo.ecu"
   },
   "permisos": [
@@ -37,70 +37,44 @@
       }
     ]
   },
-  "musica: Deck The Halls Jazz": [
-    {
-      "audio_id": "1072394718684313",
-      "title": "Drive",
-      "display_artist": "Jordan Olmos"
-    },
-    {
-      "audio_id": "421628928515941",
-      "title": "Joy To The World",
-      "display_artist": "Global Genius"
-    },
-    {
-      "audio_id": "407260304871635",
-      "title": "Deck The Halls",
-      "display_artist": "Peter Collins"
-    },
-    {
-      "audio_id": "806407797436796",
-      "title": "All The Smoke",
-      "display_artist": "Jumbo"
-    },
-    {
-      "audio_id": "37788696224111486",
-      "title": "Lofi Jingle Bells",
-      "display_artist": "Afterlight"
-    }
-  ],
-  "musica: Stayin Alive Drop It Like Its Hot": [
-    {
-      "audio_id": "1809142720268863",
-      "title": "In A Fog",
-      "display_artist": "Vestevent"
-    },
-    {
-      "audio_id": "799277344018869",
-      "title": "Build It Up",
-      "display_artist": "Ethan Schreiber"
-    }
-  ],
-  "tendencia": [
+  "musica: Cochita Consentida": [
     {
       "audio_id": "1840537927133614",
       "title": "Cochita Consentida",
       "display_artist": "Nico Salas"
     },
     {
+      "audio_id": "1084490423605079",
+      "title": "Kiss You Here",
+      "display_artist": "Giulio Cercato"
+    }
+  ],
+  "musica: El Jingle Bells HAZHLOW": [],
+  "tendencia": [
+    {
       "audio_id": "242101703312540",
       "title": "El Chulla Quiteno",
       "display_artist": "Grupo Tradicion"
     },
     {
-      "audio_id": "2370628820359785",
-      "title": "Love is Blind (Feat. Jung Kook of BTS)",
-      "display_artist": "CODE KUNST, Jung Kook"
-    },
-    {
-      "audio_id": "1845385749933597",
-      "title": "El Jingle Bells",
-      "display_artist": "HAZHLOW"
-    },
-    {
       "audio_id": "1146000641124414",
       "title": "Soba Que Soba (feat. Dicky Ranking)",
       "display_artist": "Sir Andy Vaney"
+    },
+    {
+      "audio_id": "851051296584726",
+      "title": "El Chulla Quiteño / Romántico Quito Mío",
+      "display_artist": "Banda del Regimiento Quito"
+    },
+    {
+      "audio_id": "1149816874296018",
+      "title": "December Magic",
+      "display_artist": "Peaceful Reveries"
+    },
+    {
+      "audio_id": "2370628820359785",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "display_artist": "CODE KUNST, Jung Kook"
     }
   ]
 }
