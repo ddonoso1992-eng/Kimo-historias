@@ -1,0 +1,21 @@
+{
+  "imagen": "fotos_ia/2026-12-11_abalorio-nina-con-peluche-de-unicornio_persona.jpg",
+  "salida": "2026-12-11_reel",
+  "clips": [
+    {
+      "prompt": "Realistic aspirational lifestyle commercial, Friday evening in a cozy Quito apartment before going out with friends, Christmas lights glowing in warm bokeh. Smooth handheld push-in toward her wrist as she lowers the ceramic mug of hot cocoa, laughs at a friend off-camera and proudly turns her wrist toward the camera so the small sterling silver charm of a little girl hugging a pink unicorn plush swings gently on the silver snake-chain bracelet and catches the warm light with a crisp sparkle. Cream knit sweater, natural skin texture, shallow depth of field, confident stylish young woman vibe, true-to-life small charm scale, sharp focus on the bracelet and charm, the product keeps exactly the same design.",
+      "duracion": 10
+    },
+    {
+      "prompt": "Realistic girls night social media ad, festive holiday get-together with friends at home, golden Christmas string lights and soft music mood. Cinematic slow orbit around her hand as she sets the mug aside, raises her wrist next to her smiling face and shows off the tiny silver charm of a girl with a pink unicorn plush to her friends, the charm dangles and glints on the silver snake-chain bracelet, warm cream and gold tones, natural hand motion, premium jewelry commercial lighting, true-to-life scale, the product keeps exactly the same design.",
+      "duracion": 10
+    }
+  ],
+  "textos": {
+    "gancho": "Tu amuleto más tierno",
+    "precio": "Charm Plata 925 Niña y Unicornio $10",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.72
+  }
+}
