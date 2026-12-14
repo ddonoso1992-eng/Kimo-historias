@@ -1,8 +1,8 @@
 {
-  "cuando": "2026-12-09T06:09:58+00:00",
+  "cuando": "2026-12-14T06:09:16+00:00",
   "cuenta": {
     "id": "17841467127423464",
-    "media_count": 245,
+    "media_count": 249,
     "username": "kimo.ecu"
   },
   "permisos": [
@@ -27,44 +27,52 @@
     "public_profile"
   ],
   "cupo_24h": {
-    "data": [
-      {
-        "quota_usage": 3,
-        "config": {
-          "quota_total": 100,
-          "quota_duration": 86400
-        }
-      }
-    ]
+    "ERROR": "An unknown error has occurred. (code 1, subcode None)"
   },
-  "musica: Cochita Consentida": [
+  "musica: December Magic Peaceful Reveries": [
     {
-      "audio_id": "1840537927133614",
-      "title": "Cochita Consentida",
-      "display_artist": "Nico Salas"
+      "audio_id": "1006460314724028",
+      "title": "Charli Charli",
+      "display_artist": "Indigoe"
     },
     {
-      "audio_id": "1084490423605079",
-      "title": "Kiss You Here",
-      "display_artist": "Giulio Cercato"
+      "audio_id": "1042595575911016",
+      "title": "Long December",
+      "display_artist": "Michael James Greco"
+    },
+    {
+      "audio_id": "2170692970031038",
+      "title": "Voyage To Vanished Lands",
+      "display_artist": "Paul Fowler"
+    },
+    {
+      "audio_id": "813449818396457",
+      "title": "When I'm In Motion",
+      "display_artist": "Baegod"
     }
   ],
-  "musica: El Jingle Bells HAZHLOW": [],
+  "musica: Callaita Bad Bunny": [
+    {
+      "audio_id": "908402081321284",
+      "title": "Show Me Your Fire (Instrumental)",
+      "display_artist": "Chela Rivas"
+    },
+    {
+      "audio_id": "691625573189271",
+      "title": "Birdland (Instrumental)",
+      "display_artist": "Sugartapes"
+    },
+    {
+      "audio_id": "629712604044857",
+      "title": "Suspiros De Amor",
+      "display_artist": "Kolektivo"
+    }
+  ],
   "tendencia": [
     {
-      "audio_id": "242101703312540",
-      "title": "El Chulla Quiteno",
-      "display_artist": "Grupo Tradicion"
-    },
-    {
-      "audio_id": "1146000641124414",
-      "title": "Soba Que Soba (feat. Dicky Ranking)",
-      "display_artist": "Sir Andy Vaney"
-    },
-    {
-      "audio_id": "851051296584726",
-      "title": "El Chulla Quiteño / Romántico Quito Mío",
-      "display_artist": "Banda del Regimiento Quito"
+      "audio_id": "322565551554019",
+      "title": "Deck The Halls (Jazz)",
+      "display_artist": "Global Genius"
     },
     {
       "audio_id": "1149816874296018",
@@ -72,9 +80,19 @@
       "display_artist": "Peaceful Reveries"
     },
     {
-      "audio_id": "2370628820359785",
-      "title": "Love is Blind (Feat. Jung Kook of BTS)",
-      "display_artist": "CODE KUNST, Jung Kook"
+      "audio_id": "1146000641124414",
+      "title": "Soba Que Soba (feat. Dicky Ranking)",
+      "display_artist": "Sir Andy Vaney"
+    },
+    {
+      "audio_id": "872134142019221",
+      "title": "Christmas Joy",
+      "display_artist": "Vladimir Takinov"
+    },
+    {
+      "audio_id": "1258821776191042",
+      "title": "Coming Up Roses",
+      "display_artist": "Harry Styles"
     }
   ]
 }
