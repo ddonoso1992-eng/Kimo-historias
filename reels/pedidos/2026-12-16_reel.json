@@ -1,0 +1,21 @@
+{
+  "imagen": "fotos_ia/2026-12-16_pulsera-de-plata-925-corazon-forever-con-cadena-de-seguridad-copy-3_persona.jpg",
+  "salida": "2026-12-16_reel",
+  "clips": [
+    {
+      "prompt": "Dreamy fantasy jewelry commercial, magical winter night mood. Slow cinematic push-in toward her wrist as tiny golden sparkles and glowing snow-like particles begin to float around her hand, the Christmas lights behind her bloom into soft pink and violet neon bokeh. She gently turns her wrist toward the camera and the sparkling pavé paw print charm on the thin silver snake-chain bracelet catches a beam of magical light, flashing a crisp star-shaped glint while little shimmering paw-shaped light trails drift upward like fairy dust. Cozy cream knit sweater, warm latte mug, ethereal dreamlike glow, shallow depth of field, true-to-life small charm scale, sharp focus on the bracelet, the product keeps exactly the same design.",
+      "duracion": 10
+    },
+    {
+      "prompt": "Enchanted fairytale beauty ad for young women, cinematic slow orbit around her hand in a cozy magical room. She lifts her wrist close to the camera and glowing neon pink and aqua light ribbons swirl around the silver bracelet, the pavé paw print charm sparkles and shimmers as if lit from within, floating glitter and soft bokeh orbs drift through the air, the warm fairy lights behind her pulse gently like a dream. Graceful natural hand motion, soft smile vibe, premium jewelry lighting, cream and pastel tones, true-to-life scale of the thin bracelet and small charm, the product keeps exactly the same design.",
+      "duracion": 10
+    }
+  ],
+  "textos": {
+    "gancho": "Brilla con tu huellita",
+    "precio": "Pulsera Plata 925\nHuella de Patita $20",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.72
+  }
+}
