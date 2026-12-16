@@ -1,8 +1,8 @@
 {
-  "cuando": "2026-12-14T06:09:16+00:00",
+  "cuando": "2026-12-16T06:13:24+00:00",
   "cuenta": {
     "id": "17841467127423464",
-    "media_count": 249,
+    "media_count": 251,
     "username": "kimo.ecu"
   },
   "permisos": [
@@ -27,45 +27,90 @@
     "public_profile"
   ],
   "cupo_24h": {
-    "ERROR": "An unknown error has occurred. (code 1, subcode None)"
+    "data": [
+      {
+        "quota_usage": 3,
+        "config": {
+          "quota_total": 100,
+          "quota_duration": 86400
+        }
+      }
+    ]
   },
-  "musica: December Magic Peaceful Reveries": [
+  "musica: Hot Cocoa Swing": [
     {
-      "audio_id": "1006460314724028",
-      "title": "Charli Charli",
-      "display_artist": "Indigoe"
+      "audio_id": "939668751945301",
+      "title": "Living Loud (Instrumental)",
+      "display_artist": "Ella Joy Meir"
     },
     {
-      "audio_id": "1042595575911016",
-      "title": "Long December",
-      "display_artist": "Michael James Greco"
+      "audio_id": "1095507091473045",
+      "title": "Good Morning Remix (Dawn Beyer)",
+      "display_artist": "Sleeping Lion"
     },
     {
-      "audio_id": "2170692970031038",
-      "title": "Voyage To Vanished Lands",
-      "display_artist": "Paul Fowler"
+      "audio_id": "858203952327966",
+      "title": "Swinging (Instrumental)",
+      "display_artist": "Sleeping Lion"
     },
     {
-      "audio_id": "813449818396457",
-      "title": "When I'm In Motion",
-      "display_artist": "Baegod"
+      "audio_id": "1851683862392778",
+      "title": "Letters To The North Pole (Reels Sound - Photo Dump)",
+      "display_artist": "TrackTribe"
     }
   ],
-  "musica: Callaita Bad Bunny": [
+  "musica: VOGUE Don Toliver": [
     {
-      "audio_id": "908402081321284",
-      "title": "Show Me Your Fire (Instrumental)",
-      "display_artist": "Chela Rivas"
+      "audio_id": "4319336215018695",
+      "title": "This What We Doin (Instrumental)",
+      "display_artist": "Sbvce"
     },
     {
-      "audio_id": "691625573189271",
-      "title": "Birdland (Instrumental)",
+      "audio_id": "1036706954950077",
+      "title": "Tokyo (Instrumental)",
+      "display_artist": "Tony Dark Eyes"
+    },
+    {
+      "audio_id": "937800496012793",
+      "title": "Breathe",
+      "display_artist": "Jordan Olmos"
+    },
+    {
+      "audio_id": "284605349095593",
+      "title": "City Of Gold",
+      "display_artist": "Christian Davis"
+    },
+    {
+      "audio_id": "1027843225357240",
+      "title": "Breathin'",
       "display_artist": "Sugartapes"
+    }
+  ],
+  "musica: Snowman Sia": [
+    {
+      "audio_id": "193842924859531",
+      "title": "Holiday Bells",
+      "display_artist": "Scott Dugdale"
     },
     {
-      "audio_id": "629712604044857",
-      "title": "Suspiros De Amor",
-      "display_artist": "Kolektivo"
+      "audio_id": "1183861130553498",
+      "title": "Winter",
+      "display_artist": "Giulio Cercato"
+    },
+    {
+      "audio_id": "350265329652625",
+      "title": "Memories Are Forever",
+      "display_artist": "Brent Bourgeois"
+    },
+    {
+      "audio_id": "557830636154312",
+      "title": "Christmas Piano",
+      "display_artist": "Ella Joy Meir"
+    },
+    {
+      "audio_id": "171835059332496",
+      "title": "Jingle Bells Swing",
+      "display_artist": "Giulio Cercato"
     }
   ],
   "tendencia": [
@@ -75,24 +120,24 @@
       "display_artist": "Global Genius"
     },
     {
-      "audio_id": "1149816874296018",
-      "title": "December Magic",
-      "display_artist": "Peaceful Reveries"
+      "audio_id": "1553375639730183",
+      "title": "Demasiado Fanfarrón",
+      "display_artist": "Prieto Gang"
     },
     {
-      "audio_id": "1146000641124414",
-      "title": "Soba Que Soba (feat. Dicky Ranking)",
-      "display_artist": "Sir Andy Vaney"
+      "audio_id": "843884824335982",
+      "title": "neo roneo",
+      "display_artist": "rusowsky, LATIN MAFIA"
     },
     {
-      "audio_id": "872134142019221",
-      "title": "Christmas Joy",
-      "display_artist": "Vladimir Takinov"
+      "audio_id": "25373412465646198",
+      "title": "Love Me",
+      "display_artist": "JMSN"
     },
     {
-      "audio_id": "1258821776191042",
-      "title": "Coming Up Roses",
-      "display_artist": "Harry Styles"
+      "audio_id": "2385329925545043",
+      "title": "BbY WOW",
+      "display_artist": "KAROL G, Judeline, rusowsky"
     }
   ]
 }
