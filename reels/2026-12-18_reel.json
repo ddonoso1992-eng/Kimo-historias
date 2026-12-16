@@ -1,0 +1,25 @@
+{
+  "imagen": "fotos_ia/2026-12-18_squishy-panda-azul_persona.jpg",
+  "salida": "2026-12-18_reel",
+  "clips": [
+    {
+      "prompt": "Realistic premium lifestyle commercial, handheld cinematic slow push-in toward the glittery blue panda squishy held by a stylish young woman in a cream knit sweater. Her fingers slowly squeeze the soft foam panda, it compresses gently between her hands and then slowly rises back to its full original shape, deeply satisfying slow-rise squishy motion. She smiles with delight and lifts it slightly toward the camera, proudly showing it off. Warm Christmas tree lights twinkle in the background with creamy bokeh, golden hour window light, natural skin texture, shallow depth of field, sharp focus on the panda, true-to-life scale, natural hands with five fingers, the product keeps exactly the same design.",
+      "duracion": 10,
+      "request_id": "01a27d7b-cfc3-789e-b8fb-ba0b82f38736",
+      "imagen": "fotos_ia/2026-12-18_squishy-panda-azul_persona.jpg"
+    },
+    {
+      "prompt": "Realistic aspirational holiday party moment, smooth cinematic arc shot around the young woman's hands as she playfully tilts the glittery blue panda squishy from side to side so its tiny white speckles and pink cheeks catch the light, then gives it one quick happy squeeze and it bounces softly back into shape. Cozy evening get-together mood, Christmas lights flicker and glow warmer behind her, a soft festive light sweep passes across the scene, her wavy hair moves naturally as she laughs. Energetic social media ad look, rich warm colors, crisp focus on the panda, true-to-life scale, natural hands with five fingers, the product keeps exactly the same design.",
+      "duracion": 10,
+      "request_id": "01a27d7b-d134-724d-b0c6-b9499c95d472",
+      "imagen": "fotos_ia/2026-12-18_squishy-panda-azul_persona.jpg"
+    }
+  ],
+  "textos": {
+    "gancho": "Apriétalo y relájate",
+    "precio": "Squishy Panda Azul $6",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.72
+  }
+}
