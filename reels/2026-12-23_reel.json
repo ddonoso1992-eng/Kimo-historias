@@ -1,0 +1,25 @@
+{
+  "imagen": "fotos_ia/2026-12-08_pulsera-italiana-dorada-completa-18-eslabones_persona.jpg",
+  "salida": "2026-12-23_reel",
+  "clips": [
+    {
+      "prompt": "Dreamy fantasy Christmas jewelry commercial, magical winter night mood. Slow cinematic push-in toward her wrist as tiny golden sparkles and glowing fairy-dust particles begin to float around her hand, the background softly transforms into warm golden Christmas tree lights in creamy bokeh. She gently turns her wrist toward the camera and the gold Italian charm bracelet catches a beam of magical light: a row of flat square links, each about 9x9 mm, set tightly side by side, gleaming one by one like a wave of light running across the bracelet, with a crisp star-shaped glint. Cozy cream knit sweater, warm latte mug, ethereal festive glow, shallow depth of field, true-to-life bracelet scale on a slim wrist, sharp focus on the bracelet, the product keeps exactly the same design.",
+      "duracion": 10,
+      "request_id": "01a2973b-a911-7269-8e61-c49019a10fad",
+      "imagen": "fotos_ia/2026-12-08_pulsera-italiana-dorada-completa-18-eslabones_persona.jpg"
+    },
+    {
+      "prompt": "Enchanted Christmas gift fairytale ad for young women, cinematic slow orbit around her hand in a cozy magical room. She lifts her wrist close to the camera and swirling ribbons of golden light and shimmering sparks spiral around the gold Italian bracelet of flat square links (about 9x9 mm each, pressed side by side, real size on the wrist), each polished link flashing warm reflections, floating glitter and soft bokeh orbs from twinkling Christmas tree lights drift through the air, a few tiny gold stars sparkle like a wrapped present opening. Graceful natural hand motion, soft smile, premium jewelry lighting, cream and gold tones, the product keeps exactly the same design.",
+      "duracion": 10,
+      "request_id": "01a2973b-aa0d-7cec-9d49-bf4fd54c9ac0",
+      "imagen": "fotos_ia/2026-12-08_pulsera-italiana-dorada-completa-18-eslabones_persona.jpg"
+    }
+  ],
+  "textos": {
+    "gancho": "Un regalo que se arma",
+    "precio": "Pulsera Italiana Dorada\n18 eslabones $16",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.7
+  }
+}
