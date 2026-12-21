@@ -1,0 +1,25 @@
+{
+  "imagen": "fotos_ia/2026-12-22_pulsera-italiana-dorada-completa-18-eslabones_persona.jpg",
+  "salida": "2026-12-23_reel_charms",
+  "clips": [
+    {
+      "prompt": "Dreamy fantasy Christmas jewelry commercial. Slow cinematic push-in toward her wrist as dozens of tiny Italian charms appear out of golden sparkles and float in a slow magical orbit around the gold Italian bracelet: small flat square charm links about 9x9 mm with colorful enamel designs (red hearts, stars, flowers, letters), and tiny gold dangle charms (red hearts, cherries, green clovers, crowns), each glinting as it passes the Christmas tree bokeh lights. The bracelet itself stays on her wrist, a row of flat square gold links about 9x9 mm set tightly side by side, real size, with its small red heart dangle charm. Warm golden glow, cozy cream sweater, shallow depth of field, sharp focus on the bracelet, the product keeps exactly the same design.",
+      "duracion": 10,
+      "request_id": "01a29929-8084-7025-8c45-ac84bfee264e",
+      "imagen": "fotos_ia/2026-12-22_pulsera-italiana-dorada-completa-18-eslabones_persona.jpg"
+    },
+    {
+      "prompt": "Enchanted fashion ad for young women, cinematic slow orbit around her hand. A swirling cloud of many small Italian charms spirals around her wrist like a magical snow globe: tiny square enamel charm links about 9x9 mm and little gold dangle charms with red and green zircons, hearts and stars, all sparkling with golden fairy dust and twinkling Christmas lights in soft bokeh. She raises her wrist toward the camera proudly as the charms glide in a ring around the gold Italian bracelet of flat square links pressed side by side, true-to-life small scale on a slim wrist. Premium jewelry lighting, cream and gold tones, festive magical mood, the product keeps exactly the same design.",
+      "duracion": 10,
+      "request_id": "01a29929-83aa-7866-ae9f-66e88a9eb980",
+      "imagen": "fotos_ia/2026-12-22_pulsera-italiana-dorada-completa-18-eslabones_persona.jpg"
+    }
+  ],
+  "textos": {
+    "gancho": "Moda italiana en Ecuador",
+    "precio": "Compra la tuya: $16\nCharms desde $6",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.7
+  }
+}
