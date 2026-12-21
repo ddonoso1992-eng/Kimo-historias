@@ -1,8 +1,8 @@
 {
-  "cuando": "2026-12-16T06:13:24+00:00",
+  "cuando": "2026-12-21T06:12:55+00:00",
   "cuenta": {
     "id": "17841467127423464",
-    "media_count": 251,
+    "media_count": 253,
     "username": "kimo.ecu"
   },
   "permisos": [
@@ -29,7 +29,7 @@
   "cupo_24h": {
     "data": [
       {
-        "quota_usage": 3,
+        "quota_usage": 0,
         "config": {
           "quota_total": 100,
           "quota_duration": 86400
@@ -37,107 +37,32 @@
       }
     ]
   },
-  "musica: Hot Cocoa Swing": [
-    {
-      "audio_id": "939668751945301",
-      "title": "Living Loud (Instrumental)",
-      "display_artist": "Ella Joy Meir"
-    },
-    {
-      "audio_id": "1095507091473045",
-      "title": "Good Morning Remix (Dawn Beyer)",
-      "display_artist": "Sleeping Lion"
-    },
-    {
-      "audio_id": "858203952327966",
-      "title": "Swinging (Instrumental)",
-      "display_artist": "Sleeping Lion"
-    },
-    {
-      "audio_id": "1851683862392778",
-      "title": "Letters To The North Pole (Reels Sound - Photo Dump)",
-      "display_artist": "TrackTribe"
-    }
-  ],
-  "musica: VOGUE Don Toliver": [
-    {
-      "audio_id": "4319336215018695",
-      "title": "This What We Doin (Instrumental)",
-      "display_artist": "Sbvce"
-    },
-    {
-      "audio_id": "1036706954950077",
-      "title": "Tokyo (Instrumental)",
-      "display_artist": "Tony Dark Eyes"
-    },
-    {
-      "audio_id": "937800496012793",
-      "title": "Breathe",
-      "display_artist": "Jordan Olmos"
-    },
-    {
-      "audio_id": "284605349095593",
-      "title": "City Of Gold",
-      "display_artist": "Christian Davis"
-    },
-    {
-      "audio_id": "1027843225357240",
-      "title": "Breathin'",
-      "display_artist": "Sugartapes"
-    }
-  ],
-  "musica: Snowman Sia": [
-    {
-      "audio_id": "193842924859531",
-      "title": "Holiday Bells",
-      "display_artist": "Scott Dugdale"
-    },
-    {
-      "audio_id": "1183861130553498",
-      "title": "Winter",
-      "display_artist": "Giulio Cercato"
-    },
-    {
-      "audio_id": "350265329652625",
-      "title": "Memories Are Forever",
-      "display_artist": "Brent Bourgeois"
-    },
-    {
-      "audio_id": "557830636154312",
-      "title": "Christmas Piano",
-      "display_artist": "Ella Joy Meir"
-    },
-    {
-      "audio_id": "171835059332496",
-      "title": "Jingle Bells Swing",
-      "display_artist": "Giulio Cercato"
-    }
-  ],
+  "musica: neo roneo": [],
   "tendencia": [
     {
-      "audio_id": "322565551554019",
-      "title": "Deck The Halls (Jazz)",
-      "display_artist": "Global Genius"
+      "audio_id": "1504185981592554",
+      "title": "The End Of The World (From “Avengers: Doomsday”)",
+      "display_artist": "SIENNA SPIRO"
     },
     {
-      "audio_id": "1553375639730183",
-      "title": "Demasiado Fanfarrón",
-      "display_artist": "Prieto Gang"
+      "audio_id": "629092835708696",
+      "title": "Margaret (feat. Bleachers)",
+      "display_artist": "Lana Del Rey"
     },
     {
-      "audio_id": "843884824335982",
-      "title": "neo roneo",
-      "display_artist": "rusowsky, LATIN MAFIA"
+      "audio_id": "3847697168894470",
+      "title": "Ojitos Hechiceros",
+      "display_artist": "Rodolfo Aicardi, La Típica RA7"
     },
     {
-      "audio_id": "25373412465646198",
-      "title": "Love Me",
-      "display_artist": "JMSN"
+      "audio_id": "675991622951253",
+      "title": "Back In Black",
+      "display_artist": "AC/DC"
     },
     {
-      "audio_id": "2385329925545043",
-      "title": "BbY WOW",
-      "display_artist": "KAROL G, Judeline, rusowsky"
+      "audio_id": "779220141805623",
+      "title": "All I Want for Christmas Is You",
+      "display_artist": "Mariah Carey"
     }
   ]
 }
