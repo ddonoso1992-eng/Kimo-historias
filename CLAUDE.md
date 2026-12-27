@@ -53,6 +53,22 @@ El 6-nov salió dos veces el reel de la pulsera Mano de Fátima (dos tandas lo p
 - Espera con `git pull` cada 30 s, hasta 15 min, a que todos estén en `programados/publicados/` (trae el enlace) o `programados/errores/` (trae el error). Si una pieza cae en `errores/`, reintenta UNA sola vez (autorizado por Diego, 2026-11-09): crea `F_story_N_reintento.json` solo después de ver el error, y solo si no existe ya un `_reintento` de esa pieza. Si el reintento también falla, no hagas más y avisa.
 - Respaldo solo si no hay acceso de escritura a GitHub: Windsor (`mcp__Windsor_ai__execute_action`, connector `instagram`, action `create_story`, account `17841467127423464`). Las imágenes con raw.githubusercontent.com y el video con `https://cdn.jsdelivr.net/gh/ddonoso1992-eng/Kimo-historias@main/historias/F_video.mp4`.
 
+## Accesos obligatorios de las tareas de publicación (pedido de Diego, 2026-12-27)
+Toda tarea nueva "Publicar historias KIMO <F>" (o cualquier otra que publique) debe crearse con:
+- **Repo:** `ddonoso1992-eng/Kimo-historias`.
+- **Conectores:** Shopify, Google Drive y Windsor.ai; además Metricool si ese día toca TikTok.
+
+Al crearla:
+1. Pasa la lista en `connectors` de `create_trigger`. Si rechaza un conector, no lo des por puesto.
+2. **Compruébala enseguida** con `get_trigger` o `list_triggers`: `mcp_connections` debe traer todos los conectores.
+   El repo no aparece en esa respuesta y `create_trigger` no tiene campo para ponerlo: si no puedes confirmarlo, cuéntalo como faltante.
+3. Si falta algo, avisa a Diego **ese mismo día** con PushNotification: qué tarea es y qué acceso agregar a mano.
+   No esperes a la fecha de publicación.
+4. No crees tareas de fechas que Diego no aprobó, ni dejes dos tareas activas para la misma fecha.
+
+El 2026-12-27, desde una tarea automática, `create_trigger` rechazó Windsor.ai y Metricool aunque estaban conectados,
+y `update_trigger` no permite cambiar conectores ni repo.
+
 ## Purga semanal de videos (pedido de Diego, 2026-11-09)
 Cada domingo, `tools/purgar_videos.py` pasa a Releases (`respaldo-videos`) los videos con más de 7 días y los saca del repo, para no pasar los 50 MB de jsDelivr. No toca lo programado ni lo que no tenga fecha al inicio del nombre: nombra siempre los videos `AAAA-MM-DD_...`. No vuelvas a subir al repo videos ya purgados.
 
