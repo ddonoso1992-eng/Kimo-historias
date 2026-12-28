@@ -1,0 +1,21 @@
+{
+  "imagen": "fotos_ia/2026-12-30_charm-italiano-colgante-corona-zircon-rojo-dorada_persona.jpg",
+  "salida": "2026-12-30_reel",
+  "clips": [
+    {
+      "prompt": "Dreamy cinematic fantasy commercial for New Year's Eve, slow magical push-in toward the young woman's wrist wearing a gold Italian charm bracelet made of flat square links about 9x9 mm placed side by side, true-to-life size on her wrist, with a small gold crown charm set with red zircon stones dangling from one link. Tiny golden sparkles and glitter dust start swirling around her wrist like fairy magic, the red zircons in the crown catch the light and glow like little rubies, the polished square links shimmer with a light sweep moving across them. Soft warm window light turns into a glowing golden haze, floating bokeh lights in champagne and soft pink drift through the air, she slowly turns her wrist toward the camera to show off the crown charm. Ethereal dream atmosphere, shallow depth of field, crisp focus on the bracelet and crown charm, natural hand with five fingers, the product keeps exactly the same design.",
+      "duracion": 10
+    },
+    {
+      "prompt": "Magical New Year night fantasy scene, smooth cinematic orbit around the young woman's hand as she lifts her mug and the gold Italian charm bracelet of flat square 9x9 mm links sits at its real size on her wrist, the little gold crown charm with red zircon stones swinging gently. Golden firework sparkles burst softly in the blurred window behind her, glowing neon pink and gold light trails float around her wrist like shooting stars, glitter rains slowly in slow motion and each square link reflects the twinkling lights. The crown charm glints with a radiant red shimmer as the camera reaches a close hero shot. Enchanted, glamorous, youthful social media ad look, rich warm golds and deep reds, sharp focus on the bracelet, natural hand with five fingers, the product keeps exactly the same design.",
+      "duracion": 10
+    }
+  ],
+  "textos": {
+    "gancho": "Corónate este Año Nuevo",
+    "precio": "Charm Corona $6\nPulsera dorada $16",
+    "cierre": "Envíos a todo Ecuador",
+    "whatsapp": "Pide por WhatsApp 098 325 1505",
+    "precio_y": 0.74
+  }
+}
