@@ -1,8 +1,8 @@
 {
-  "cuando": "2026-12-21T06:12:55+00:00",
+  "cuando": "2026-12-28T06:13:23+00:00",
   "cuenta": {
     "id": "17841467127423464",
-    "media_count": 253,
+    "media_count": 254,
     "username": "kimo.ecu"
   },
   "permisos": [
@@ -29,7 +29,7 @@
   "cupo_24h": {
     "data": [
       {
-        "quota_usage": 0,
+        "quota_usage": 3,
         "config": {
           "quota_total": 100,
           "quota_duration": 86400
@@ -37,32 +37,85 @@
       }
     ]
   },
-  "musica: neo roneo": [],
+  "musica: You Make My Dreams": [
+    {
+      "audio_id": "730052578533080",
+      "title": "Glowing Sky",
+      "display_artist": "bbox"
+    },
+    {
+      "audio_id": "1123342089228911",
+      "title": "The Best Day",
+      "display_artist": "Ruby Amanfu"
+    },
+    {
+      "audio_id": "193009103867405",
+      "title": "The Art of Love",
+      "display_artist": "Lyle Workman"
+    },
+    {
+      "audio_id": "157334058355816",
+      "title": "Pretty Thing",
+      "display_artist": "Kiri T"
+    },
+    {
+      "audio_id": "24902623226010227",
+      "title": "Glow Up",
+      "display_artist": "Letta J"
+    }
+  ],
+  "musica: Vogue Madonna": [
+    {
+      "audio_id": "1827129954467579",
+      "title": "Dreams",
+      "display_artist": "Chela Rivas"
+    },
+    {
+      "audio_id": "1822151564904328",
+      "title": "Murder Mystery",
+      "display_artist": "Sam Marshall"
+    },
+    {
+      "audio_id": "608334931793444",
+      "title": "Rose Petal Love (Instrumental)",
+      "display_artist": "Shuba"
+    },
+    {
+      "audio_id": "1653462685135496",
+      "title": "Love And Wine",
+      "display_artist": "Symphonic Planet"
+    },
+    {
+      "audio_id": "1369509361952542",
+      "title": "Aura",
+      "display_artist": "cloud cover"
+    }
+  ],
   "tendencia": [
     {
-      "audio_id": "1504185981592554",
-      "title": "The End Of The World (From “Avengers: Doomsday”)",
-      "display_artist": "SIENNA SPIRO"
+      "audio_id": "236247110451646",
+      "title": "Feliz Navidad",
+      "display_artist": "José Feliciano"
     },
     {
-      "audio_id": "629092835708696",
-      "title": "Margaret (feat. Bleachers)",
-      "display_artist": "Lana Del Rey"
+      "audio_id": "873164670286638",
+      "title": "Aquel Nap ZzZz",
+      "display_artist": "Rauw Alejandro"
     },
     {
-      "audio_id": "3847697168894470",
-      "title": "Ojitos Hechiceros",
-      "display_artist": "Rodolfo Aicardi, La Típica RA7"
+      "audio_id": "2311855989235805",
+      "title": "Merry Christmas (Instrumental)",
+      "display_artist": "Adharsh Arjun"
     },
     {
-      "audio_id": "675991622951253",
-      "title": "Back In Black",
-      "display_artist": "AC/DC"
+      "audio_id": "2058998797514397",
+      "title": "Last Christmas",
+      "display_artist": "Wham!"
     },
     {
-      "audio_id": "779220141805623",
-      "title": "All I Want for Christmas Is You",
-      "display_artist": "Mariah Carey"
+      "audio_id": "775990388248999",
+      "title": "Somewhere in My Memory",
+      "display_artist": "The City of Prague Philharmonic Orchestra, Crouch End Festival Chorus"
     }
   ]
 }
