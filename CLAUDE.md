@@ -122,3 +122,8 @@ que pasa por sus brazos (los extremos descansan en los postes negros); se le da 
 pies 360° alrededor de ese eje, como un muñeco de futbolín, y con los pies patea el balón. En todo prompt de video con
 spinners describe esa mecánica y aclara que los muñecos no caminan, no se deslizan ni se paran: solo giran en su sitio.
 Revisa los cuadros: si no giran así, no lo mandes como listo.
+
+## Pulseras italianas con varios charms (pedido de Diego, 2026-12-28)
+Desde la próxima historia con charm o pulsera italiana, muestra la pulsera con MUCHOS charms italianos distintos, no con uno solo.
+- Arma la imagen de referencia con la foto real de la pulsera y las fotos reales de varios charms en stock (handles charm-italiano-...).
+- El texto dice qué producto es el del precio, para que no parezca que la pulsera armada cuesta eso; revisa el stock de los charms que se ven.
