@@ -6,3 +6,4 @@ Ejemplo usado en el reel de los cubos (rutas y ajustes son de ese video: cámbia
 4. `comp.py 0_0 0_1 ...`: tomas con fondo nuevo en `out/`.
 5. `../editar_reel.py plan2.json salida.mp4 voz.mp3`.
 `fondo.py` dibuja el paisaje de bloques (dibujo propio).
+Con `pl` en `cfg.json` se quita también la mesa: calcula el plano de la mesa y deja solo lo que sobresale (así no se ve el mantel).

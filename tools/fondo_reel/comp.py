@@ -20,7 +20,10 @@ def plano(n):
 def mascara(d,c,size):
     d=d.astype(np.float32); lo,hi=np.percentile(d,1),np.percentile(d,99.5); n=(d-lo)/(hi-lo)
     m=np.clip((n-c['lo'])/c.get('r',.08),0,1)
-    if c.get('ob') is not None:
+    if c.get('pl'):
+        a=plano(n); h,w=n.shape;Y,X=np.mgrid[0:h,0:w]; res=n-(a[0]*X/w+a[1]*Y/h+a[2]); e=c.get('eps',.009)
+        m=np.clip((res-e)/.007,0,1)*np.clip((n-c['pl'])/.04,0,1)
+    elif c.get('ob') is not None:
         a=plano(n)
         if a is not None:
             h,w=n.shape;Y,X=np.mgrid[0:h,0:w]; res=n-(a[0]*X/w+a[1]*Y/h+a[2])
@@ -37,8 +40,9 @@ def compon(im,m,t):
     r=max(1080/cw,1920/ch);W,H=1080/r,1920/r;x+=(cw-W)/2;y+=(ch-H)/2;b=(x,y,x+W,y+H)
     f=np.asarray(im.resize((1080,1920),Image.LANCZOS,box=b),np.float32)
     M=Image.fromarray((m*255).astype(np.uint8)).resize((478,850),Image.BICUBIC).filter(ImageFilter.MinFilter(3)).resize(im.size,Image.BICUBIC).resize((1080,1920),Image.BICUBIC,box=b).filter(ImageFilter.GaussianBlur(2))
-    M=np.asarray(M,np.float32)[...,None]/255
-    return Image.fromarray((f*M+BG*(1-M)).clip(0,255).astype(np.uint8))
+    S=Image.fromarray(np.pad(np.asarray(M.resize((270,480))),((6,0),(0,0)))[:480]).filter(ImageFilter.GaussianBlur(9)).resize((1080,1920)); S=np.asarray(S,np.float32)[...,None]/255
+    M=np.asarray(M,np.float32)[...,None]/255; B=BG*(1-.45*S)
+    return Image.fromarray((f*M+B*(1-M)).clip(0,255).astype(np.uint8))
 def cuadro(s,k,ema=None):
     i,j=map(int,s.split('_')); f=f'f/{s}/{k:04d}.png'; c=CFG[s]
     h=f'hd/{s}/{k:04d}.jpg'; im=Image.open(h if os.path.exists(h) else f).convert('RGB'); m=mascara(np.load(f[:-3]+'npy'),c,im.size)
