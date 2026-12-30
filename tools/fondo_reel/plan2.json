@@ -1,0 +1,148 @@
+{
+ "carpeta": "/tmp/bg/out",
+ "frases": [
+  {
+   "dur": 2.6,
+   "subs": [
+    "¿Quieres sacarle el *celular* a tu hijo?",
+    "¿Quieres sacarle el *celular* a tu hijo?",
+    "*Mira esto*"
+   ],
+   "tomas": [
+    {
+     "clip": "0_0.mp4",
+     "ini": 0,
+     "fin": 1.7333333333333334,
+     "peso": 2
+    },
+    {
+     "clip": "0_1.mp4",
+     "ini": 0,
+     "fin": 0.8666666666666667,
+     "peso": 1
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "subs": [
+    "Son cubos *magnéticos*",
+    "y se pegan *solitos*"
+   ],
+   "tomas": [
+    {
+     "clip": "1_0.mp4",
+     "ini": 0,
+     "fin": 1.4
+    },
+    {
+     "clip": "1_1.mp4",
+     "ini": 0,
+     "fin": 1.4
+    }
+   ]
+  },
+  {
+   "dur": 2.35,
+   "subs": [
+    "En la caja vienen",
+    "*120 piezas*"
+   ],
+   "tomas": [
+    {
+     "clip": "2_0.mp4",
+     "ini": 0,
+     "fin": 0.9
+    },
+    {
+     "clip": "6hd.mp4",
+     "ini": 5.6,
+     "fin": 8.6,
+     "peso": 1.6
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "subs": [
+    "Para armar *casas*",
+    "*torres*",
+    "*puentes*",
+    "¡lo que se *imagine*!"
+   ],
+   "tomas": [
+    {
+     "clip": "3_0.mp4",
+     "ini": 0,
+     "fin": 1.4,
+     "peso": 1.4
+    },
+    {
+     "clip": "3_1.mp4",
+     "ini": 0,
+     "fin": 1.4,
+     "peso": 1.4
+    },
+    {
+     "clip": "3_2.mp4",
+     "ini": 0,
+     "fin": 1.0,
+     "peso": 1
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "subs": [
+    "Y cuando termina,",
+    "lo *tumba*",
+    "y vuelve a *empezar*"
+   ],
+   "tomas": [
+    {
+     "clip": "4_0.mp4",
+     "ini": 0,
+     "fin": 1.2,
+     "peso": 1
+    },
+    {
+     "clip": "4_1.mp4",
+     "ini": 0,
+     "fin": 1.7,
+     "peso": 1.4
+    }
+   ]
+  },
+  {
+   "dur": 2.65,
+   "precio": "$20",
+   "sello": "Desde 6 años",
+   "subs": [
+    "Cuestan *$20*",
+    "*Enviamos* a todo *Ecuador*"
+   ],
+   "tomas": [
+    {
+     "clip": "5_0.mp4",
+     "ini": 0,
+     "fin": 2.6666666666666665
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "cierre": {
+    "palabra": "CUBOS",
+    "whatsapp": "098 325 1505",
+    "pie": "Y te lo separamos"
+   },
+   "tomas": [
+    {
+     "clip": "6_0.mp4",
+     "ini": 0,
+     "fin": 4.2
+    }
+   ]
+  }
+ ]
+}
